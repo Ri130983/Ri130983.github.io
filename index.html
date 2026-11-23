@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rick Dunn · Customer Operations work at Zonar</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#005BF8;--blue-d:#0049C6;--yellow:#FFD800;--ink:#212121;--muted:#5C5C5C;--line:#D9D9D9;--smoke:#F4F4F4;--tint:#EEF4FF;--navy:#0B1530}
+*{box-sizing:border-box}
+body{margin:0;font-family:Roboto,system-ui,sans-serif;color:var(--ink);background:var(--smoke);line-height:1.5}
+a{color:var(--blue)}a:hover{color:var(--blue-d)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+header{background:var(--navy);color:#fff;padding:56px 0 64px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);border:1px solid rgba(255,216,0,.45);background:rgba(255,216,0,.12);padding:6px 12px;border-radius:999px}
+h1{font-size:clamp(32px,4.5vw,52px);font-weight:800;line-height:1.1;margin:18px 0 14px;max-width:820px}
+header p{font-size:19px;color:#DDE3EE;max-width:720px;margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:-24px 0 28px;position:relative}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 15px Roboto,sans-serif;color:var(--ink);cursor:pointer;box-shadow:0 4px 6px rgba(0,0,0,.06)}
+.chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:24px;padding-bottom:64px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{position:relative;height:200px;overflow:hidden;background:#E9EDF3;border-bottom:1px solid var(--line)}
+.thumb iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform:scale(.29);transform-origin:0 0;pointer-events:none}
+.thumb a.cover{position:absolute;inset:0}
+.thumb.lock{background:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#DDE3EE;font-size:14px;font-weight:500}
+.thumb.lock svg{width:44px;height:44px;fill:none;stroke:var(--yellow);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.st.lockd{background:#212121;color:#fff}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--smoke);color:var(--muted)}
+.st{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px}
+.st.prop{background:#FFF4CC;color:#5C4A00}
+.st.draft{background:var(--tint);color:var(--blue)}
+.st.ready{background:#E6F2E7;color:#2E7D32}
+.card h2{font-size:20px;margin:0;line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.mkt{background:var(--tint);border-radius:10px;padding:12px 14px;font-size:14px;color:var(--ink)}
+.mkt b{color:var(--blue)}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:8px;font-weight:600;font-size:14px;text-decoration:none}
+.btn-p{background:var(--blue);color:#fff}.btn-p:hover{background:var(--blue-d);color:#fff}
+.btn-o{border:1.5px solid var(--line);color:var(--ink)}.btn-o:hover{border-color:var(--blue);color:var(--blue)}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(--muted);background:#fff}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="eyebrow">Customer Operations · Zonar</span>
+    <h1>Tools, proposals and campaigns I've built for Zonar</h1>
+    <p>A working library from Rick Dunn, VP of Customer Operations. Each one is a live page you can click through. Notes on each card say what's ready for marketing and what still needs a decision.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="filters" role="group" aria-label="Filter by area">
+    <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" type="button" data-f="programs" aria-pressed="false">Customer programs</button>
+    <button class="chip" type="button" data-f="compliance" aria-pressed="false">CARB compliance</button>
+    <button class="chip" type="button" data-f="enablement" aria-pressed="false">Sales and support enablement</button>
+    <button class="chip" type="button" data-f="adoption" aria-pressed="false">Adoption campaigns</button>
+  </div>
+
+  <div class="grid">
+
+    <article class="card" data-c="programs">
+      <div class="thumb"><iframe src="/zonar-referral-refresh/" title="Preview of Refer and Earn refresh" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/zonar-referral-refresh/" aria-label="Open Refer and Earn refresh"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st prop">Proposal</span><span class="tag">Customer programs</span><span class="tag">Nov 2026</span></div>
+        <h2>Refer &amp; Earn page refresh</h2>
+        <p>A simpler referral page with a reward calculator, a shorter form, share links, and a new offer for customers who extend their own agreement.</p>
+        <div class="mkt"><b>For marketing:</b> needs a Zonar hero photo, sign-off on reward amounts and extension terms, and a build on zonar.com.</div>
+        <div class="links"><a class="btn btn-p" href="/zonar-referral-refresh/">Open page</a><a class="btn btn-o" href="https://github.com/Ri130983/zonar-referral-refresh">Repo</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="programs">
+      <div class="thumb"><iframe src="/zonar-referral-refresh/in-app.html" title="Preview of in-app referral concept" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/zonar-referral-refresh/in-app.html" aria-label="Open in-app referral concept"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st prop">Concept</span><span class="tag">Customer programs</span><span class="tag">Nov 2026</span></div>
+        <h2>In-app Refer &amp; earn panel</h2>
+        <p>A gift icon in the app's top bar opens a referral panel, an extension offer, and a status view of past referrals. No pop-ups.</p>
+        <div class="mkt"><b>For marketing:</b> copy and offer messaging to review. Product would build it.</div>
+        <div class="links"><a class="btn btn-p" href="/zonar-referral-refresh/in-app.html">Open concept</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="compliance">
+      <div class="thumb"><iframe src="/Clean-Truck-Check-Calculator/zonar_emissions_roi_calculator_carb_website.html" title="Preview of emissions ROI calculator" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/Clean-Truck-Check-Calculator/zonar_emissions_roi_calculator_carb_website.html" aria-label="Open emissions ROI calculator"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Ready for review</span><span class="tag">CARB compliance</span></div>
+        <h2>Emissions Check ROI calculator</h2>
+        <p>Fleets enter their vehicle count and scan frequency and see what CARB compliance costs without Zonar. Built for the website.</p>
+        <div class="mkt"><b>For marketing:</b> could go straight onto the CARB page ahead of quarterly testing in October 2027.</div>
+        <div class="links"><a class="btn btn-p" href="/Clean-Truck-Check-Calculator/zonar_emissions_roi_calculator_carb_website.html">Open calculator</a><a class="btn btn-o" href="https://github.com/Ri130983/Clean-Truck-Check-Calculator">Repo</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="compliance">
+      <div class="thumb"><iframe src="/Clean-Truck-Check-Calculator/zonar_carb_roi_branded.html" title="Preview of Clean Truck Check ROI calculator" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/Clean-Truck-Check-Calculator/zonar_carb_roi_branded.html" aria-label="Open Clean Truck Check ROI calculator"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Ready for review</span><span class="tag">CARB compliance</span></div>
+        <h2>Clean Truck Check ROI calculator</h2>
+        <p>Compares the cost of manual Clean Truck Check scheduling with Zonar's automated emissions checks, including the move to 4 tests a year.</p>
+        <div class="mkt"><b>For marketing:</b> works as a sales leave-behind or a gated campaign asset.</div>
+        <div class="links"><a class="btn btn-p" href="/Clean-Truck-Check-Calculator/zonar_carb_roi_branded.html">Open calculator</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="compliance">
+      <div class="thumb"><iframe src="/Clean-Truck-Check-Calculator/zonar_v4_ctc_one_pager.html" title="Preview of V4 one-pager" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/Clean-Truck-Check-Calculator/zonar_v4_ctc_one_pager.html" aria-label="Open V4 one-pager"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Ready for review</span><span class="tag">CARB compliance</span></div>
+        <h2>V4 Clean Truck Check one-pager</h2>
+        <p>Product overview for Zonar's CARB-certified V4 device, which submits Clean Truck Check data automatically during normal driving.</p>
+        <div class="mkt"><b>For marketing:</b> a starting point for a campaign one-pager. Pairs with the two calculators.</div>
+        <div class="links"><a class="btn btn-p" href="/Clean-Truck-Check-Calculator/zonar_v4_ctc_one_pager.html">Open one-pager</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="enablement">
+      <div class="thumb"><iframe src="/equipment-platform-lookup/" title="Preview of equipment and platform lookup" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/equipment-platform-lookup/" aria-label="Open equipment and platform lookup"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st draft">Working draft</span><span class="tag">Sales and support enablement</span></div>
+        <h2>Equipment and platform lookup</h2>
+        <p>Pick what a customer needs, or search by equipment model, and get the right Zonar platform recommendation and compatibility check.</p>
+        <div class="mkt"><b>For marketing:</b> a source for product page compatibility info once the flagged items are confirmed.</div>
+        <div class="links"><a class="btn btn-p" href="/equipment-platform-lookup/">Open lookup</a><a class="btn btn-o" href="https://github.com/Ri130983/equipment-platform-lookup">Repo</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="adoption">
+      <div class="thumb"><iframe src="/ignition-pendo-guide-strategy/Pendo%20Guide%20Journey%20Map%20for%20Ignition.html" title="Preview of migration journey map" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/ignition-pendo-guide-strategy/Pendo%20Guide%20Journey%20Map%20for%20Ignition.html" aria-label="Open migration journey map"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Used in 2026</span><span class="tag">Adoption campaigns</span></div>
+        <h2>Platform migration journey map</h2>
+        <p>The Pendo in-app guides and email touchpoints we used to move customers to the new platform, from first invite through the feedback ask.</p>
+        <div class="mkt"><b>For marketing:</b> a reusable template for any launch that combines in-app guides with email.</div>
+        <div class="links"><a class="btn btn-p" href="/ignition-pendo-guide-strategy/Pendo%20Guide%20Journey%20Map%20for%20Ignition.html">Open journey map</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="internal">
+      <div class="thumb lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Passphrase required</span><a class="cover" href="/pulse-readout/" aria-label="Open survey readout, passphrase required"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st lockd">Password protected</span><span class="tag">Survey readout</span></div>
+        <h2>Survey dashboard</h2>
+        <p>Survey results readout. Access is by passphrase only.</p>
+        <div class="mkt"><b>For marketing:</b> ask Rick for access if you need it.</div>
+        <div class="links"><a class="btn btn-p" href="/pulse-readout/">Open (passphrase)</a></div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer><div class="wrap"><span>Rick Dunn · VP of Customer Operations, Zonar</span><span>Working drafts. Confirm details with Customer Operations before external use.</span></div></footer>
+
+<script>
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));
+  c.setAttribute('aria-pressed','true');
+  const f=c.dataset.f;
+  document.querySelectorAll('.card').forEach(card=>card.classList.toggle('hidden',f!=='all'&&card.dataset.c!==f&&card.dataset.c!=='internal'));
+}));
+</script>
+</body>
+</html>
