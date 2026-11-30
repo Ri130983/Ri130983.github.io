@@ -63,6 +63,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <button class="chip" type="button" data-f="enablement" aria-pressed="false">Sales and support enablement</button>
     <button class="chip" type="button" data-f="adoption" aria-pressed="false">Adoption campaigns</button>
     <button class="chip" type="button" data-f="promos" aria-pressed="false">Promotions</button>
+    <button class="chip" type="button" data-f="internal" aria-pressed="false">Survey readouts</button>
   </div>
 
   <div class="grid">
@@ -176,7 +177,7 @@ document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
   document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));
   c.setAttribute('aria-pressed','true');
   const f=c.dataset.f;
-  document.querySelectorAll('.card').forEach(card=>card.classList.toggle('hidden',f!=='all'&&card.dataset.c!==f&&card.dataset.c!=='internal'));
+  document.querySelectorAll('.card').forEach(card=>card.classList.toggle('hidden',f!=='all'&&card.dataset.c!==f));
 }));
 </script>
 </body>
