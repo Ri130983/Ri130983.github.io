@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6H0Y3DJX6C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6H0Y3DJX6C');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rick Dunn · Tools I built</title>
@@ -245,6 +253,13 @@ document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
   c.setAttribute('aria-pressed','true');
   const f=c.dataset.f;
   document.querySelectorAll('.card').forEach(card=>card.classList.toggle('hidden',f!=='all'&&card.dataset.c!==f));
+  if(typeof gtag==='function'){gtag('event','filter_area',{area:f});}
+}));
+document.querySelectorAll('.card a').forEach(a=>a.addEventListener('click',()=>{
+  if(typeof gtag!=='function') return;
+  const card=a.closest('.card');
+  const title=card&&card.querySelector('h2')?card.querySelector('h2').textContent.trim():a.getAttribute('href');
+  gtag('event','select_content',{content_type:card?card.dataset.c:'unknown',item_id:title,link_url:a.getAttribute('href')});
 }));
 </script>
 </body>
