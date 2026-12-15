@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rick Dunn · Customer Operations work at Zonar</title>
+<title>Rick Dunn · Tools I built</title>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--blue:#005BF8;--blue-d:#0049C6;--yellow:#FFD800;--ink:#212121;--muted:#5C5C5C;--line:#D9D9D9;--smoke:#F4F4F4;--tint:#EEF4FF;--navy:#0B1530}
@@ -49,8 +49,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <body>
 <header>
   <div class="wrap">
-    <span class="eyebrow">Customer Operations · Zonar</span>
-    <h1>Tools, proposals and campaigns I've built for Zonar</h1>
+    <span class="eyebrow">Customer Operations</span>
+    <h1>Tools I built</h1>
     <p>A working library from Rick Dunn, VP of Customer Operations. Each one is a live page you can click through. Notes on each card say what's ready for marketing and what still needs a decision.</p>
   </div>
 </header>
@@ -58,6 +58,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <main class="wrap">
   <div class="filters" role="group" aria-label="Filter by area">
     <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" type="button" data-f="training" aria-pressed="false">Training &amp; enablement</button>
     <button class="chip" type="button" data-f="programs" aria-pressed="false">Customer programs</button>
     <button class="chip" type="button" data-f="compliance" aria-pressed="false">CARB compliance</button>
     <button class="chip" type="button" data-f="enablement" aria-pressed="false">Sales and support enablement</button>
@@ -68,13 +69,68 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
   <div class="grid">
 
+    <article class="card" data-c="training">
+      <div class="thumb"><iframe src="training/Company_Name_V4_Customer_Install_Guide.html" title="Preview of V4 Interactive Install Guide" loading="lazy" tabindex="-1"></iframe><a class="cover" href="training/Company_Name_V4_Customer_Install_Guide.html" aria-label="Open V4 Interactive Install Guide"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Customer-facing</span><span class="tag">Training &amp; enablement</span></div>
+        <h2>V4 Interactive Install Guide</h2>
+        <p>Self-guided, drag-and-drop hardware installation walkthrough with wiring validation, prep checklist, and LED diagnostics (EN/ES).</p>
+        <div class="mkt"><b>Portfolio highlight:</b> adapted from internal training into a customer self-service experience.</div>
+        <div class="links"><a class="btn btn-p" href="training/Company_Name_V4_Customer_Install_Guide.html">Open guide</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="training">
+      <div class="thumb"><iframe src="training/Company_Name_V4_Install_Simulator.html" title="Preview of V4 Install Simulator" loading="lazy" tabindex="-1"></iframe><a class="cover" href="training/Company_Name_V4_Install_Simulator.html" aria-label="Open V4 Install Simulator"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Training tool</span><span class="tag">Training &amp; enablement</span></div>
+        <h2>V4 Install Simulator</h2>
+        <p>Hands-on hardware installation simulator with scored practice scenarios, guided hints, and real-world reference photos (EN/ES).</p>
+        <div class="mkt"><b>Note:</b> directed the build for installer and support onboarding.</div>
+        <div class="links"><a class="btn btn-p" href="training/Company_Name_V4_Install_Simulator.html">Open simulator</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="training">
+      <div class="thumb"><iframe src="training/Company_Name_HOS_Clock_Workshop.html" title="Preview of HOS Clock Workshop" loading="lazy" tabindex="-1"></iframe><a class="cover" href="training/Company_Name_HOS_Clock_Workshop.html" aria-label="Open HOS Clock Workshop"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Training tool</span><span class="tag">Training &amp; enablement</span></div>
+        <h2>HOS Clock Workshop</h2>
+        <p>Interactive Hours of Service (49 CFR Part 395) simulator covering ELD logs, exemptions, and clock rules (EN/ES).</p>
+        <div class="mkt"><b>Note:</b> directed the build for frontline support HOS compliance training.</div>
+        <div class="links"><a class="btn btn-p" href="training/Company_Name_HOS_Clock_Workshop.html">Open workshop</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="training">
+      <div class="thumb"><iframe src="training/Company_Name_RMA_Guide_T1.html" title="Preview of Tier-1 RMA Process Guide" loading="lazy" tabindex="-1"></iframe><a class="cover" href="training/Company_Name_RMA_Guide_T1.html" aria-label="Open Tier-1 RMA Process Guide"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Training tool</span><span class="tag">Training &amp; enablement</span></div>
+        <h2>Tier-1 RMA Process Guide</h2>
+        <p>Interactive decision tree and step-by-step CRM/ERP walkthrough for warranty RMAs and no-charge replacement orders (EN/ES).</p>
+        <div class="mkt"><b>Note:</b> directed the build to standardize Tier-1 RMA handling and QA compliance.</div>
+        <div class="links"><a class="btn btn-p" href="training/Company_Name_RMA_Guide_T1.html">Open guide</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-c="training">
+      <div class="thumb"><iframe src="training/Company_Name_Techsbook_Guide_T1.html" title="Preview of Techsbook Tier-1 Guide" loading="lazy" tabindex="-1"></iframe><a class="cover" href="training/Company_Name_Techsbook_Guide_T1.html" aria-label="Open Techsbook Tier-1 Guide"></a></div>
+      <div class="body">
+        <div class="tags"><span class="st ready">Training tool</span><span class="tag">Training &amp; enablement</span></div>
+        <h2>Techsbook Tier-1 Quoting &amp; Scheduling Guide</h2>
+        <p>Interactive workflow with an embedded installation pricing calculator and ready-to-use customer email templates (EN/ES).</p>
+        <div class="mkt"><b>Note:</b> directed the build to improve Tier-1 quoting accuracy and scheduling speed.</div>
+        <div class="links"><a class="btn btn-p" href="training/Company_Name_Techsbook_Guide_T1.html">Open guide</a></div>
+      </div>
+    </article>
+
     <article class="card" data-c="programs">
       <div class="thumb"><iframe src="/zonar-referral-refresh/" title="Preview of Refer and Earn refresh" loading="lazy" tabindex="-1"></iframe><a class="cover" href="/zonar-referral-refresh/" aria-label="Open Refer and Earn refresh"></a></div>
       <div class="body">
         <div class="tags"><span class="st prop">Proposal</span><span class="tag">Customer programs</span><span class="tag">Nov 2026</span></div>
         <h2>Refer &amp; Earn page refresh</h2>
         <p>A simpler referral page with a reward calculator, a shorter form, share links, and a new offer for customers who extend their own agreement.</p>
-        <div class="mkt"><b>For marketing:</b> needs a Zonar hero photo, sign-off on reward amounts and extension terms, and a build on zonar.com.</div>
+        <div class="mkt"><b>For marketing:</b> needs a hero photo, sign-off on reward amounts and extension terms, and a build on the company website.</div>
         <div class="links"><a class="btn btn-p" href="/zonar-referral-refresh/">Open page</a><a class="btn btn-o" href="https://github.com/Ri130983/zonar-referral-refresh">Repo</a></div>
       </div>
     </article>
@@ -95,7 +151,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="body">
         <div class="tags"><span class="st ready">Ready for review</span><span class="tag">CARB compliance</span></div>
         <h2>Emissions Check ROI calculator</h2>
-        <p>Fleets enter their vehicle count and scan frequency and see what CARB compliance costs without Zonar. Built for the website.</p>
+        <p>Fleets enter their vehicle count and scan frequency and see what CARB compliance costs without automated telematics. Built for the website.</p>
         <div class="mkt"><b>For marketing:</b> could go straight onto the CARB page ahead of quarterly testing in October 2027.</div>
         <div class="links"><a class="btn btn-p" href="/Clean-Truck-Check-Calculator/zonar_emissions_roi_calculator_carb_website.html">Open calculator</a><a class="btn btn-o" href="https://github.com/Ri130983/Clean-Truck-Check-Calculator">Repo</a></div>
       </div>
@@ -106,7 +162,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="body">
         <div class="tags"><span class="st ready">Ready for review</span><span class="tag">CARB compliance</span></div>
         <h2>Clean Truck Check ROI calculator</h2>
-        <p>Compares the cost of manual Clean Truck Check scheduling with Zonar's automated emissions checks, including the move to 4 tests a year.</p>
+        <p>Compares the cost of manual Clean Truck Check scheduling with automated emissions checks, including the move to 4 tests a year.</p>
         <div class="mkt"><b>For marketing:</b> works as a sales leave-behind or a gated campaign asset.</div>
         <div class="links"><a class="btn btn-p" href="/Clean-Truck-Check-Calculator/zonar_carb_roi_branded.html">Open calculator</a></div>
       </div>
@@ -117,7 +173,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="body">
         <div class="tags"><span class="st ready">Ready for review</span><span class="tag">CARB compliance</span></div>
         <h2>V4 Clean Truck Check one-pager</h2>
-        <p>Product overview for Zonar's CARB-certified V4 device, which submits Clean Truck Check data automatically during normal driving.</p>
+        <p>Product overview for the CARB-certified V4 device, which submits Clean Truck Check data automatically during normal driving.</p>
         <div class="mkt"><b>For marketing:</b> a starting point for a campaign one-pager. Pairs with the two calculators.</div>
         <div class="links"><a class="btn btn-p" href="/Clean-Truck-Check-Calculator/zonar_v4_ctc_one_pager.html">Open one-pager</a></div>
       </div>
@@ -128,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="body">
         <div class="tags"><span class="st draft">Working draft</span><span class="tag">Sales and support enablement</span></div>
         <h2>Equipment and platform lookup</h2>
-        <p>Pick what a customer needs, or search by equipment model, and get the right Zonar platform recommendation and compatibility check.</p>
+        <p>Pick what a customer needs, or search by equipment model, and get the right platform recommendation and compatibility check.</p>
         <div class="mkt"><b>For marketing:</b> a source for product page compatibility info once the flagged items are confirmed.</div>
         <div class="links"><a class="btn btn-p" href="/equipment-platform-lookup/">Open lookup</a><a class="btn btn-o" href="https://github.com/Ri130983/equipment-platform-lookup">Repo</a></div>
       </div>
@@ -181,7 +237,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </main>
 
-<footer><div class="wrap"><span>Rick Dunn · VP of Customer Operations, Zonar</span><span>Working drafts. Confirm details with Customer Operations before external use.</span></div></footer>
+<footer><div class="wrap"><span>Rick Dunn · VP of Customer Operations</span><span>Working drafts. Confirm details with Customer Operations before external use.</span></div></footer>
 
 <script>
 document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
